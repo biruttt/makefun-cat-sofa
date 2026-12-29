@@ -1,0 +1,30 @@
+# One Image: The Cat Who Definitely Didn't Touch the Sofa
+
+![Competition](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)
+![Rank](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/biruttt/makefun-cat-sofa/rank.svg)
+![Reward](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/biruttt/makefun-cat-sofa/reward.svg)
+
+Bounty: https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a
+
+A single flat-illustration image, drawn entirely in code with Pillow: an
+orange tabby sits beside the sofa with huge innocent eyes, a halo, and one
+paw raised in a solemn oath. The sofa tells another story — claw slashes,
+a torn cushion bursting with stuffing, a cat-shaped dent still pressed into
+the seat, shed fur everywhere, paw prints on the rug, and one cushion
+knocked clean onto the floor. Even the raised paw has stuffing stuck to it.
+
+One image only: no text, no captions, no collage, no panels.
+
+## Run
+
+```bash
+pip install Pillow
+python3 main.py
+```
+
+Writes `entry.png` (1024x1024) into `MAKEFUN_OUTPUT_DIR` if that
+environment variable is set, otherwise into the current directory.
+
+## License
+
+MIT
