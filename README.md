@@ -6,7 +6,8 @@
 
 Bounty: https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a
 
-A single flat-illustration image, drawn entirely in code with Pillow: an
+A single flat-illustration image, drawn entirely in code with only the
+Python standard library (a tiny built-in rasterizer and PNG encoder): an
 orange tabby sits beside the sofa with huge innocent eyes, a halo, and one
 paw raised in a solemn oath. The sofa tells another story — claw slashes,
 a torn cushion bursting with stuffing, a cat-shaped dent still pressed into
@@ -18,7 +19,6 @@ One image only: no text, no captions, no collage, no panels.
 ## Run
 
 ```bash
-pip install Pillow
 python3 main.py
 ```
 
